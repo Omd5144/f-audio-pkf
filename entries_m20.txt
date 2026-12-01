@@ -1,0 +1,127 @@
+M20_9.33_HSP_20260820.pkf: 7701081 bytes, brand='F.AUDIO' model='M20' ver=b'VER2' subver=0x32 entries=124
+  header: table_off=0x108 unk_0c=0x3b8b9f46 b15=0x9 b18=0x8 tail19=09ea07a600 unk_1e=184384
+  regions: header [0x0-0x107], table [0x108-0xca7], names [0xca8-0x1c75], data [0x1c76-0x758258]
+  [  0] BOOT-LOADER                  off=0x001c76 size=   18994 B=0xdaa8daf0 C=0xdaa8dad8 CZip
+  [  1] MAINAPP                      off=0x0066a8 size=  746810 B=0xdaa8dab0 C=0xdaa8dabc CZip
+  [  2] ARM-MCU                      off=0x0bcbe2 size=    3566 B=0xdaa8daf0 C=0xdaa8dad8 CZip
+  [  3] TOUCH-FW                     off=0x0bd9d0 size=    9958 B=0xdaa8daf0 C=0xdaa8dad8 CZip
+  [  4] eng12x24.fnt                 off=0x0c00b6 size=   12288 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [  5] font_24.fnt                  off=0x0c30b6 size= 2454268 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [  6] unicode.dat                  off=0x31a3b2 size=  336420 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [  7] uitext.uid                   off=0x36c5d6 size=   57646 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [  8] ui_color.ini                 off=0x37a704 size=   12931 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [  9] UI\CHARGBAT.PNG              off=0x37d987 size=   22278 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 10] UI\CHARGEAC.PNG              off=0x38308d size=    1941 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 11] UI-1\BG.PNG                  off=0x383822 size=  148428 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 12] UI-1\BAT-1.RAW               off=0x3a7bee size=    2408 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 13] UI-1\BAT-2.RAW               off=0x3a8556 size=    2408 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 14] UI-1\BAT-3.RAW               off=0x3a8ebe size=    2408 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 15] UI-1\BAT-4.RAW               off=0x3a9826 size=    2408 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 16] UI-1\BAT-C.RAW               off=0x3aa18e size=    2408 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 17] UI-1\HP.RAW                  off=0x3aaaf6 size=    1608 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 18] UI-1\BT.RAW                  off=0x3ab13e size=    1608 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 19] UI-1\ALARM.RAW               off=0x3ab786 size=    1608 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 20] UI-1\D-MUSIC0.PNG            off=0x3abdce size=   32442 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 21] UI-1\D-MUSIC1.PNG            off=0x3b3c88 size=   33914 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 22] UI-1\D-BTAMP0.PNG            off=0x3bc102 size=   36122 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 23] UI-1\D-BTAMP1.PNG            off=0x3c4e1c size=   39072 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 24] UI-1\D-DISK0.PNG             off=0x3ce6bc size=   26545 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 25] UI-1\D-DISK1.PNG             off=0x3d4e6d size=   28988 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 26] UI-1\D-SETUP0.PNG            off=0x3dbfa9 size=   32994 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 27] UI-1\D-SETUP1.PNG            off=0x3e408b size=   35696 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 28] UI-1\B-MUSIC0.PNG            off=0x3ecbfb size=   44413 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 29] UI-1\B-MUSIC1.PNG            off=0x3f7978 size=   46257 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 30] UI-1\B-BTAMP0.PNG            off=0x402e29 size=   38862 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 31] UI-1\B-BTAMP1.PNG            off=0x40c5f7 size=   41090 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 32] UI-1\B-DISK0.PNG             off=0x416679 size=   33822 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 33] UI-1\B-DISK1.PNG             off=0x41ea97 size=   39701 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 34] UI-1\B-SETUP0.PNG            off=0x4285ac size=   46404 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 35] UI-1\B-SETUP1.PNG            off=0x433af0 size=   51224 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 36] UI-1\C-MUSIC0.PNG            off=0x440308 size=   54672 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 37] UI-1\C-MUSIC1.PNG            off=0x44d898 size=   53197 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 38] UI-1\C-BTAMP0.PNG            off=0x45a865 size=   64901 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 39] UI-1\C-BTAMP1.PNG            off=0x46a5ea size=   63519 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 40] UI-1\C-DISK0.PNG             off=0x479e09 size=   45695 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 41] UI-1\C-DISK1.PNG             off=0x485088 size=   47136 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 42] UI-1\C-SETUP0.PNG            off=0x4908a8 size=   56105 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 43] UI-1\C-SETUP1.PNG            off=0x49e3d1 size=   52587 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [ 44] UI-1\GOBACK.RAW              off=0x4ab13c size=    1304 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 45] UI-1\PLYPLAY.RAW             off=0x4ab654 size=   11888 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 46] UI-1\PLYLAST.RAW             off=0x4ae4c4 size=    7752 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 47] UI-1\PLYNEXT.RAW             off=0x4b030c size=    7752 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 48] UI-1\PLYPAUS.RAW             off=0x4b2154 size=   11672 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 49] UI-1\PLAY54.RAW              off=0x4b4eec size=   11888 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 50] UI-1\PRTK54.RAW              off=0x4b7d5c size=    7752 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 51] UI-1\NXTK54.RAW              off=0x4b9ba4 size=    7752 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 52] UI-1\PAUSE54.RAW             off=0x4bb9ec size=   11672 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 53] UI-1\PLAY44.RAW              off=0x4be784 size=    7928 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 54] UI-1\PLAYP44.RAW             off=0x4c067c size=    7752 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 55] UI-1\PRTK44.RAW              off=0x4c24c4 size=    7752 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 56] UI-1\NXTK44.RAW              off=0x4c430c size=    7752 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 57] UI-1\PAUSE44.RAW             off=0x4c6154 size=    7928 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 58] UI-1\PLAY32.RAW              off=0x4c804c size=    4232 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 59] UI-1\PRTK32.RAW              off=0x4c90d4 size=    4104 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 60] UI-1\NXTK32.RAW              off=0x4ca0dc size=    4104 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 61] UI-1\PAUSE32.RAW             off=0x4cb0e4 size=    4232 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 62] UI-1\FOLDERIN.RAW            off=0x4cc16c size=    5192 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 63] UI-1\MUSICICN.RAW            off=0x4cd5b4 size=    4908 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 64] UI-1\ALBUMICN.RAW            off=0x4ce8e0 size=    5192 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 65] UI-1\ARTISTIN.RAW            off=0x4cfd28 size=    5192 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 66] UI-1\GENREICN.RAW            off=0x4d1170 size=    5192 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 67] UI-1\UNKOWICN.RAW            off=0x4d25b8 size=    4908 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 68] UI-1\LOCKARR.RAW             off=0x4d38e4 size=    1032 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 69] UI-1\LOCKSCR.RAW             off=0x4d3cec size=    2312 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 70] UI-1\EQBAR.RAW               off=0x4d45f4 size=    2056 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 71] UI-1\MENUOFF.RAW             off=0x4d4dfc size=    9224 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 72] UI-1\MENUON.RAW              off=0x4d7204 size=    9224 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 73] UI-1\LEDDARK.RAW             off=0x4d960c size=    2124 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 74] UI-1\LEDBRIGH.RAW            off=0x4d9e58 size=    2124 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 75] UI-1\FAVI-NO.RAW             off=0x4da6a4 size=    2312 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 76] UI-1\FAVI-YES.RAW            off=0x4dafac size=    2312 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 77] UI-1\EQICON.RAW              off=0x4db8b4 size=    2312 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 78] UI-1\PLISTICN.RAW            off=0x4dc1bc size=    2312 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 79] UI-1\MOREICON.RAW            off=0x4dcac4 size=    2312 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 80] UI-1\CK-N-0.RAW              off=0x4dd3cc size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 81] UI-1\CK-N-1.RAW              off=0x4e4bd4 size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 82] UI-1\CK-N-2.RAW              off=0x4ec3dc size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 83] UI-1\CK-N-3.RAW              off=0x4f3be4 size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 84] UI-1\CK-N-4.RAW              off=0x4fb3ec size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 85] UI-1\CK-N-5.RAW              off=0x502bf4 size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 86] UI-1\CK-N-6.RAW              off=0x50a3fc size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 87] UI-1\CK-N-7.RAW              off=0x511c04 size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 88] UI-1\CK-N-8.RAW              off=0x51940c size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 89] UI-1\CK-N-9.RAW              off=0x520c14 size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 90] UI-1\CK-F-0.RAW              off=0x52841c size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 91] UI-1\CK-F-1.RAW              off=0x52fc24 size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 92] UI-1\CK-F-2.RAW              off=0x53742c size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 93] UI-1\CK-F-3.RAW              off=0x53ec34 size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 94] UI-1\CK-F-4.RAW              off=0x54643c size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 95] UI-1\CK-F-5.RAW              off=0x54dc44 size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 96] UI-1\CK-F-6.RAW              off=0x55544c size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 97] UI-1\CK-F-7.RAW              off=0x55cc54 size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 98] UI-1\CK-F-8.RAW              off=0x56445c size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [ 99] UI-1\CK-F-9.RAW              off=0x56bc64 size=   30728 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [100] UI-1\CKSYM.RAW               off=0x57346c size=   14408 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [101] UI-1\CKUPN.RAW               off=0x576cb4 size=    2312 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [102] UI-1\CKDNN.RAW               off=0x5775bc size=    2312 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [103] UI-1\CKUPF.RAW               off=0x577ec4 size=    2312 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [104] UI-1\CKDNF.RAW               off=0x5787cc size=    2312 B=0xdaa8daf0 C=0xdaa8dad8 raw
+  [105] UI-1\DEFCOVER.PNG            off=0x5790d4 size=  187493 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [106] LOGO\ONOFF_2.PNG             off=0x5a6d39 size=   93291 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [107] LOGO\ONOFF_4.PNG             off=0x5bd9a4 size=   94226 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [108] LOGO\ONOFF_6.PNG             off=0x5d49b6 size=   94798 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [109] LOGO\ONOFF_8.PNG             off=0x5ebc04 size=   95232 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [110] LOGO\ONOFF_10.PNG            off=0x603004 size=   96570 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [111] LOGO\ONOFF_12.PNG            off=0x61a93e size=   98393 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [112] LOGO\ONOFF_14.PNG            off=0x632997 size=   99733 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [113] LOGO\ONOFF_16.PNG            off=0x64af2c size=  101012 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [114] LOGO\ONOFF_18.PNG            off=0x6639c0 size=  102018 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [115] LOGO\ONOFF_20.PNG            off=0x67c842 size=  102608 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [116] LOGO\ONOFF_22.PNG            off=0x695912 size=  102149 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [117] LOGO\ONOFF_24.PNG            off=0x6ae817 size=  101893 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [118] LOGO\ONOFF_26.PNG            off=0x6c761c size=  101272 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [119] LOGO\ONOFF_28.PNG            off=0x6e01b4 size=  100382 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [120] LOGO\ONOFF_30.PNG            off=0x6f89d2 size=   98865 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [121] LOGO\ONOFF_32.PNG            off=0x710c03 size=   97814 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [122] LOGO\ONOFF_34.PNG            off=0x728a19 size=   97474 B=0xdaa8daf0 C=0xdaa8dad8 PNG
+  [123] LOGO\ONOFF_36.PNG            off=0x7406db size=   97150 B=0xdaa8daf0 C=0xdaa8dad8 PNG
